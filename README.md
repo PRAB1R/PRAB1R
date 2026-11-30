@@ -1,13 +1,13 @@
 # 👋 Hi, I'm Prabir Das
 
-I'm a CSE Graduate passionate about **DevOps**, **Cloud Computing**. I love building scalable systems, automating deployments, and exploring new tech!
+I'm a CSE Graduate passionate about **DevOps** and **Cloud Computing**. I love building scalable systems, automating deployments, and exploring new tech!
 
 - 🔭 Currently working on:
-  *
+  - **projects
 - 🌱 Learning:
-  - Python
+  - Python & advanced DevOps workflows
 - 💬 Ask me about:
-  - tutorials
+  - Tutorials, Git, GitHub, and Cloud fundamentals
 - 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/prabir-cse)
 
 ---
@@ -15,7 +15,7 @@ I'm a CSE Graduate passionate about **DevOps**, **Cloud Computing**. I love buil
 ## 🛠️ Skills & Tools
 
 ![Python](https://img.shields.io/badge/-Python-333?style=flat&logo=python)
-![AWS](https://img.shields.io/badge/-AWS-232F3E?style=flat&logo=amazon-aws&logoColor=white)
+![AWS](https://img.shields.io/badge/-AWS-232F3E?style=flat&logo=amazonaws&logoColor=white)
 ![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git)
 ![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github)
 
@@ -37,7 +37,8 @@ I'm a CSE Graduate passionate about **DevOps**, **Cloud Computing**. I love buil
 
 ## 📌 Featured Projects
 
-- *
+- **[Project Name](https://github.com/PRAB1R/your-repo-name)** — Brief one-line description of what it does.
+- **[Project Name 2](https://github.com/PRAB1R/your-second-repo)** — Brief one-line description of what it does.
 
 ---
 
