@@ -23,9 +23,9 @@ I'm a CSE Graduate passionate about **DevOps** and **Cloud Computing**. I love b
 
 ## 📈 GitHub Stats
 
-![PRAB1R's GitHub stats](https://github-readme-stats.vercel.app/api?username=PRAB1R&show_icons=true&theme=radical)
+![PRAB1R's GitHub stats](https://github-readme-stats-fast.vercel.app/api?username=PRAB1R&show_icons=true&theme=radical)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=PRAB1R&layout=compact&theme=radical)
+![Top Languages](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=PRAB1R&layout=compact&theme=radical)
 
 ---
 
