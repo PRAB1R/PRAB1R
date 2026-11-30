@@ -23,9 +23,9 @@ I'm a CSE Graduate passionate about **DevOps**, **Cloud Computing**. I love buil
 
 ## 📈 GitHub Stats
 
-![PR4BIR's GitHub stats](https://github-readme-stats.vercel.app/api?username=PR4BIR&show_icons=true&theme=radical)
+![PRAB1R's GitHub stats](https://github-readme-stats.vercel.app/api?username=PRAB1R&show_icons=true&theme=radical)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=PR4BIR&layout=compact&theme=radical)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=PRAB1R&layout=compact&theme=radical)
 
 ---
 
